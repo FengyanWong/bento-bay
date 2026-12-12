@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7e4">
+  <title>Bento Bay · Lunch by the sea</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="food.js"></script>
+  <script defer src="guests.js"></script>
+  <script defer src="engine.js"></script>
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <header class="wrap">
+    <h1><img src="mark.svg" alt="">Bento Bay</h1>
+    <nav>
+      <a href="../../index.html" id="collection" hidden>Collection</a>
+      <button id="shifts"><svg viewBox="0 0 24 24"><path d="M5 9v11h14V9M2 9l3-6h14l3 6q-1 5-5 2-2 3-5 0-3 3-5 0-4 3-5-2ZM10 20v-5h4v5"/></svg> Shifts</button>
+      <button class="circle" aria-label="Sound" aria-pressed="false" id="sound"></button>
+      <button class="circle" aria-label="How to play" id="help">?</button>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="window" aria-label="Seaside lunch counter">
+      <div class="status">
+        <strong id="mode">Harbour lunch</strong>
+        <div class="readout"><span>Order <b id="count"></b></span><span><span class="coin">★</span> <b id="coins"></b></span></div>
+        <button id="pause" hidden>Pause</button>
+      </div>
+      <div id="guest" aria-hidden="true"></div>
+      <div class="ticket">
+        <h2 id="request"></h2>
+        <div id="order"></div>
+      </div>
+      <div id="ack" hidden></div>
+    </section>
+    <div class="worktop">
+      <div class="supply">
+        <h2>Ingredients</h2>
+        <div id="menu"></div>
+      </div>
+      <div class="lunch">
+        <div class="title">
+          <h2>Your bento</h2>
+          <button id="undo"><svg viewBox="0 0 24 24"><path d="M9 4 3 10l6 6M3 10h10q8 0 8 9"/></svg> Undo</button>
+        </div>
+        <div id="box"></div>
+        <button id="serve">Serve lunch</button>
+      </div>
+    </div>
+    <footer>
+      <p id="message" role="status"></p>
+      <span id="best"></span>
+    </footer>
+  </main>
+  <dialog aria-labelledby="dialogTitle"><section id="panel"></section></dialog>
+</body>
+</html>
